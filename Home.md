@@ -1,0 +1,108 @@
+Welcome to the Vive-Game wiki!
+
+<Actions>
+
+	<Action>
+		<Name>BuildMineGeneric</Name>
+		<Building>Mine</Building>
+		<Pattern>
+			<ReplaceBuilding></ReplaceBuilding>
+			<Condition>
+				<Name>HighestAdjacent</Name>
+				<Terrains>
+					<Terrain>Stone</Terrain>
+				</Terrains>
+				<Buildings>
+					<Building>House</Building>
+					<Building>Mine</Building>
+				</Buildings>
+			<Condition>
+			<Resources>
+				<Resource>
+					<Name>Climb</Name>
+					<Value>1</Value>
+				</Resource>
+				<Resource>
+					<Name>Food</Name>
+					<Value>-3</Value>
+				</Resource>
+			</Resources>
+		</Pattern>
+	</Action>
+
+	<Action>
+		<Name>BuildHouseGeneric</Name>
+		<Building>House</Building>
+		<Pattern>
+			<ReplaceBuilding></ReplaceBuilding>
+			<Condition>
+				<Name>HighestAdjacent</Name>
+				<Terrains>
+					<Terrain>Grass</Terrain>
+					<Terrain>Marsh</Terrain>
+				</Terrains>
+				<Buildings>
+					<Building>House</Building>
+					<Building>Farm</Building>
+				</Buildings>
+			<Condition>
+			<Resources>
+				<Resource>
+					<Name>Population</Name>
+					<Value>2</Value>
+				</Resource>
+				<Resource>
+					<Name>Food</Name>
+					<Value>-1</Value>
+				</Resource>
+			</Resources>
+		</Pattern>
+	</Action>
+
+	<Action>
+		<Name>BuildFarmGeneric</Name>
+		<Building>Farm</Building>		
+		<Pattern>
+			<ReplaceBuilding></ReplaceBuilding>
+			<Condition>
+				<Name>LowestAdjacent</Name>
+				<Terrains>
+					<Terrain>Marsh</Terrain>
+				</Terrains>
+				<Buildings>
+					<Building>Farm</Building>
+					<Building>House</Building>
+				</Buildings>
+			<Condition>
+			<Resources>
+				<Resource>
+					<Name>Food</Name>
+					<Value>4</Value>
+				</Resource>
+			</Resources>
+		</Pattern>
+
+		<Pattern>
+			<ReplaceBuilding></ReplaceBuilding>
+			<Condition>
+				<Name>LowestAdjacent</Name>
+				<Terrains>
+					<Terrain>Grass</Terrain>
+				</Terrains>
+				<Buildings>
+					<Building>Farm</Building>
+					<Building>House</Building>
+				</Buildings>
+			<Condition>
+			<Resources>
+				<Resource>
+					<Name>Food</Name>
+					<Value>2</Value>
+				</Resource>
+			</Resources>
+		</Pattern>
+
+	</Action>
+
+
+</Actions>
